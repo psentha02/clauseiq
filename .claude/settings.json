@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd /Users/psentha/Projects/contract_clause_extractor/frontend && npx tsc --noEmit 2>&1 | head -20"
+          },
+          {
+            "type": "command",
+            "command": "cd /Users/psentha/Projects/contract_clause_extractor/backend && ruff check . 2>&1 | head -20"
+          }
+        ]
+      }
+    ]
+  }
+}
